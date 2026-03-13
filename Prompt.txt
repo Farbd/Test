@@ -1,0 +1,2 @@
+Create an application that looks for a file called "LLMInput.csv" as a CSV file in its directory. Asks for a prompt P from user and a number N from user. Then splits the CSV file into batches of N rows (For example if the CSV has 100 rows and N=50, there will be 2 batches of 50 rows).
+Then it sends each N rows to OpenAI LLM with prompt P (but the prompt works on each row separately) and returns the output per each row. It creates an output CSV file called "LLMOutput.csv" that has the same number of rows as input CSV with the responses from LLM.
